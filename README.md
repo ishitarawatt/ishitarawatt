@@ -65,7 +65,7 @@ Tailors a resume to a job posting **without fabricating experience**, surfaces h
 
 - Agent pipeline: Analyzer → Tailor ⇄ Critic → Coach
 - Deterministic guardrails, full tracing, CI-gated evals
-- **59 eval cases across 6 role families · 62 unit tests**
+- **59 eval cases across 6 role families · 69 unit tests**
 - Browser demo that shows the Critic rejecting a fabricated bullet
 
 ### 📊 [AgnaSight](https://github.com/ishitarawatt/AgnaSight) · [live demo](https://agnasight.com)
@@ -73,7 +73,7 @@ Tailors a resume to a job posting **without fabricating experience**, surfaces h
 
 AI-powered **deal intelligence platform** for sales teams. It analyses pipeline health, flags risky deals, recommends next steps and supports revenue forecasting.
 
-### 🌐 [ARchive: Augmented Reality System](https://github.com/ishitarawatt/ARchive-Augmented-Reality-System)
+### 🌐 [ARchive: Augmented Reality System](https://github.com/ishitarawatt/ARchive)
 `Three.js` · `WebXR` · `Unity` · `AR Foundation` · `C#`
 
 Cross-platform AR experience (web + mobile). Scan an image marker to overlay 3D models or video, backed by a shared marker-to-content mapping layer.
@@ -92,8 +92,6 @@ Face recognition using **PCA (Eigenfaces) → LDA → MLP classifier**, with acc
 | [Climate-Cast](https://github.com/ishitarawatt/Climate-Cast) | Weather app: current conditions + 5-day forecast, search or GPS | JavaScript, OpenWeatherMap API |
 | [email-automation-system](https://github.com/ishitarawatt/email-automation-system) | Bulk personalised email sender with logging and error handling | Python, SMTP |
 | [web-scraper](https://github.com/ishitarawatt/web-scraper) | Product title/price/rating scraper with pagination and CSV export | Python, BeautifulSoup |
-| [Smart-Recommendation-System](https://github.com/ishitarawatt/Smart-Recommendation-System) | Recommendation system | Python |
-| [Health-Guardian-AI](https://github.com/ishitarawatt/Health-Guardian-AI) | Health-focused AI application | AI |
 | [Neoflo Product Case](https://github.com/ishitarawatt/neoflo-product-intern-case) | Product intern case with working prototype | HTML |
 
 ---
